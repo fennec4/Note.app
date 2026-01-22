@@ -24,7 +24,7 @@ A full-stack responsive web application that allows users to create, view, and m
 - **Dotenv**: For managing environment variables (API keys, Database URI).
 
 ## 🎓 Acknowledgments & Learning Sources
-This project was built while following the comprehensive MERN stack tutorial by **[Insert YouTuber Name Here, e.g., "The Net Ninja" or "JavaScript Mastery"]**. 
+This project was built while following the comprehensive MERN stack tutorial by **[(https://www.youtube.com/watch?v=F9gB5b4jgOI&t=12352s)]**. 
 
 Through this tutorial, I learned:
 - How to connect a React frontend to a Node.js backend.
